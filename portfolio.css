@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.8);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a {
+  font-size: 18px;
+  color: white;
+  margin-left: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: turquoise;
+}
+
+/* HOME */
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 10%;
+  height: 100vh;
+}
+
+.home-content h1.name {
+  font-size: 56px;
+  font-weight: 700;
+  color: turquoise;
+  transition: text-shadow 0.3s;
+}
+
+/* .home-content h1.name:hover {
+  text-shadow: 0 0 20px aquamarine;
+} */
+
+.home-content .highlight {
+  color: turquoise;
+  font-weight: bold;
+}
+
+/* IMAGE */
+.home-img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 4px solid turquoise;
+  box-shadow: 0 0 30px turquoise;
+  transition: transform 1s ease;
+}
+
+.home-img:hover {
+  transform: scale(1.1);
+}
+
+/* SOCIAL ICONS */
+.social-media {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.social-media a i {
+  border: 2px solid turquoise;
+  padding: 10px;
+  border-radius: 50%;
+  color: turquoise;
+  transition: 0.3s;
+  font-size: 20px;
+}
+
+.social-media a i:hover {
+  background: turquoise;
+  color: black;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 10px 30px;
+  background: turquoise;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  color: black;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: transparent;
+  border: 2px solid turquoise;
+  color: turquoise;
+  box-shadow: 0 0 20px turquoise;
+}
+
+/* SECTION HEADING */
+.heading {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.heading span {
+  color: turquoise;
+}
+
+/* ABOUT */
+.About {
+  padding: 100px 10%;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* SKILLS */
+.Skills {
+  padding: 100px 10%;
+}
+
+.Skills h3 {
+  margin-top: 20px;
+  color: turquoise;
+}
+
+.Skills ul {
+  margin: 10px 0 20px 20px;
+}
+
+/* PROJECTS */
+.Projects {
+  padding: 100px 10%;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  text-decoration: none;
+}
+
+.project-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  border: 2px solid transparent;
+  text-decoration: none;
+}
+
+.project-card:hover {
+  border-color: turquoise;
+  box-shadow: 0 0 20px turquoise;
+}
+
+/* CONTACT */
+.Contact {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 2px solid turquoise;
+  border-radius: 10px;
+  background: transparent;
+  color: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 10px turquoise;
+}
+
+.home-img {
+    /* width: 300px;         
+    height: 250px;
+    /* width: 600px; */
+    width: 80%;
+    height: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    /* background-image: url("images/fatimapic2.jpeg"); 
+    background-size:cover;   
+    background-position:center; 
+    background-repeat: no-repeat;
+    
+
+
+    /* border: 4px solid aquamarine;
+    box-shadow: 0 0 40px aquamarine;
+    transition: transform 1.5s ease;
+    position: fixed; */
+}
+
+.home-img:hover {
+    transform: scale(1.1); 
+}
+
+
+
+.home-img:hover {
+  transform: scale(1.1);
+}
+
+.home-img:hover {
+  transform: scale(1.1);
+}
+
+/* NAME */
+.home-content h1.name {
+  font-size: 56px;
+  font-weight: 700;
+  color: white; /* normal white now */
+}
+
+/* HEADER SCROLL EFFECT */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.8);
+  z-index: 100;
+  transition: box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+  box-shadow: 0 2px 10px rgba(0,255,200,0.3);
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+
+

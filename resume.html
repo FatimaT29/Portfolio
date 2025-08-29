@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatima Thaseen - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+            animation: fadeIn 8s ease-in-out;
+        }
+
+        /* Resume container */
+        .resume {
+            background: white;
+            display: flex;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            max-width: 900px;
+            width: 100%;
+            transition: transform 0.6s ease, box-shadow 0.6s ease;
+            animation: floatEffect 10s infinite ease-in-out;
+        }
+
+        /* Hover zoom & glow effect */
+        .resume:hover {
+            transform: scale(1.02);
+            box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Left Column */
+        .left {
+            background: #0b5f4e;
+            color: white;
+            padding: 30px;
+            width: 35%;
+        }
+
+        /* Profile picture zoom on hover */
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border: 3px solid white;
+            transition: transform 0.8s ease;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.8s ease;
+        }
+
+        .profile-pic:hover img {
+            transform: scale(1.15);
+        }
+
+        .name {
+            font-size: 22px;
+            font-weight: bold;
+            transition: color 0.5s ease;
+        }
+
+        .name:hover {
+            color: #ffd700;
+        }
+
+        .title {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            margin-top: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-bottom: 2px solid #fff;
+            padding-bottom: 5px;
+        }
+
+        .contact, .education, .award {
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .contact p, .education p, .award p {
+            margin: 5px 0;
+        }
+
+        /* Right Column */
+        .right {
+            padding: 30px;
+            width: 65%;
+            transition: background 0.6s ease;
+        }
+
+        .right:hover {
+            background: #fdfdfd;
+        }
+
+        .objective, .experience, .skills, .certificates, .hobbies, .languages {
+            margin-bottom: 20px;
+        }
+
+        .right h3 {
+            font-size: 18px;
+            color: #0b5f4e;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #0b5f4e;
+            padding-bottom: 5px;
+            transition: color 0.5s ease;
+        }
+
+        .right h3:hover {
+            color:black;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            font-size: 14px;
+            transition: transform 0.4s ease, color 0.4s ease;
+        }
+
+        li:hover {
+            transform: translateX(5px);
+            color: #0b5f4e;
+        }
+
+        /* Fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Floating animation */
+        @keyframes floatEffect {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="resume">
+        <!-- Left Section -->
+        <div class="left">
+            <div class="profile-pic">
+                <img src="fatimapic2.jpeg" alt="Profile Picture">
+            </div>
+            <div class="name">Fatima Thaseen</div>
+            <div class="title">B.Com Student</div>
+
+            <div class="section-title">Contact</div>
+            <div class="contact">
+                <p>📞 8766217978</p>
+                <p>✉ fatima.thaseen.458571@gmail.com</p>
+                <p>📍 Mohan Garden, New Delhi - 110059</p>
+            </div>
+
+            <div class="section-title">Education</div>
+            <div class="education">
+                <p><b>B.Com (3rd Year)</b> - Pursuing</p>
+                <p><b>12th (CBSE)</b> - 2023</p>
+                <p><b>10th (CBSE)</b> - 2021</p>
+            </div>
+            <button id="om">Print</button>
+        </div>
+
+        <!-- Right Section -->
+        <div class="right">
+            <div class="objective">
+                <h3>Objective</h3>
+                <p>To contribute to a reputable organization by applying my skills and knowledge with the right attitude to deliver meaningful outcomes and grow professionally.</p>
+            </div>
+
+            <div class="skills">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Basic Computer Knowledge</li>
+                    <li>Tally Prime with GST</li>
+                    <li>Photoshop CS6 & CorelDRAW X6</li>
+                    <li>HTML, CSS , Java Script</li>
+                    <li>MySQL and PHP</li>
+                </ul>
+            </div>
+
+            <div class="certificates">
+                <h3>Certificates & Internships</h3>
+                <ul>
+                    <li>Freedom Employability Academy (FEA) - 2024</li>
+                    <li>Finance Internship at SD Wealth Solution - 2024</li>
+                    <li>Diploma in Computer - 2024</li>
+                    <li>Internship at Muskurahat Foundation - 2023</li>
+                </ul>
+            </div>
+
+            <div class="experience">
+                <h3>Experience</h3>
+                <p>Fresher (Seeking first full-time opportunity)</p>
+            </div>
+
+            <div class="hobbies">
+                <h3>Hobbies</h3>
+                <ul>
+                    <li>Reading</li>
+                    <li>Painting</li>
+                </ul>
+            </div>
+
+            <div class="languages">
+                <h3>Languages Known</h3>
+                <ul>
+                    <li>English</li>
+                    <li>Hindi</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script>
+        let fatima = document.getElementById("om");
+        function Print(){
+            window.print()
+        }
+        fatima.addEventListener("click", Print)
+    </script>
+
+</body>
+</html>
